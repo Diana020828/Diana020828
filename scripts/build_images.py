@@ -37,44 +37,40 @@ STYLE = f"""
 @font-face {{ font-family: Body; src: url("{(FONT_CACHE / 'InstrumentSans.ttf').as_uri()}"); font-weight: 400 700; }}
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 body {{ position: relative; overflow: hidden; background: {LAVENDER}; color: {PLUM}; font-family: Body; }}
-h1 {{ font: 700 1px/0.98 Display; letter-spacing: -0.03em; font-variation-settings: "SOFT" 100, "opsz" 96; }}
+h1 {{ font: 400 1px/1.02 Display; letter-spacing: -0.03em; font-variation-settings: "SOFT" 100, "opsz" 96; }}
+p {{ width: max-content; padding: 17px 24px; border-radius: 28px 28px 28px 7px; background: {PAPER}; }}
+p.visitor {{ margin-left: auto; border-radius: 28px 28px 7px 28px; background: {PLUM}; color: {PAPER}; font-weight: 700; }}
 """
 
 HEADER = f"""
 <style>
-  .copy {{ position: absolute; left: 56px; top: 50px; }}
-  h1 {{ font-size: 84px; }}
-  p {{ margin-top: 26px; font-size: 26px; }}
-  img {{ position: absolute; inset: 0 0 0 auto; width: 400px; height: 400px; object-fit: cover; object-position: 50% 45%; }}
+  img {{ position: absolute; left: 56px; top: 50px; width: 300px; height: 300px; border-radius: 50%; object-view-box: inset(20% 13.75% 24% 16.25%); }}
+  .copy {{ position: absolute; left: 410px; right: 56px; top: 46px; }}
+  h1 {{ font-size: 80px; }}
+  p {{ margin-top: 26px; font-size: 24px; }}
+  p.visitor {{ margin-top: 10px; }}
 </style>
-<div class="copy">
-  <h1>Every lead,<br>followed up.<br>Automatically.</h1>
-  <p><strong>Diana Pinzon</strong>, marketing and sales automation</p>
-</div>
 <img src="{(ASSETS / 'portrait.webp').as_uri()}" alt="">
+<div class="copy">
+  <h1>Every lead, followed up.<br>Automatically.</h1>
+  <p>I'm Diana Pinzon. What is going on?</p>
+  <p class="visitor">My leads wait for hours</p>
+</div>
 """
 
-# The panel repeats the problem selector of the portfolio's home page
+# The conversation of the portfolio's home page
 BANNER = f"""
 <style>
-  .copy {{ position: absolute; left: 600px; top: 52px; }}
-  h1 {{ font-size: 82px; }}
-  p {{ margin-top: 24px; font-size: 24px; }}
-  ul {{ position: absolute; inset: 0 0 0 auto; width: 390px; padding: 0 28px; background: {PLUM}; color: {PAPER};
-        display: grid; align-content: center; gap: 8px; list-style: none; font-size: 22px; font-weight: 700; }}
-  li {{ padding: 17px 18px; border-radius: 9px; }}
-  li:first-child {{ background: {LAVENDER}; color: {PLUM}; }}
+  h1 {{ position: absolute; left: 600px; top: 40px; font-size: 76px; }}
+  .talk {{ position: absolute; left: 600px; right: 56px; top: 216px; }}
+  p {{ font-size: 23px; }}
+  p.visitor {{ margin-top: 10px; }}
 </style>
-<div class="copy">
-  <h1>Every lead,<br>followed up.<br>Automatically.</h1>
-  <p>n8n, GoHighLevel, HubSpot and custom software</p>
+<h1>Every lead, followed up.<br>Automatically.</h1>
+<div class="talk">
+  <p>What is going on in your sales?</p>
+  <p class="visitor">I can't tell which ad sells</p>
 </div>
-<ul>
-  <li>My leads wait for hours</li>
-  <li>We copy data by hand</li>
-  <li>I can't tell which ad sells</li>
-  <li>I depend on referrals</li>
-</ul>
 """
 
 
