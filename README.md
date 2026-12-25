@@ -1,12 +1,12 @@
-<a href="https://portfoliodiana.netlify.app"><img src="assets/header.svg" width="100%" alt="Every lead, followed up. Automatically. Diana Pinzon, marketing and sales automation" /></a>
+<a href="https://portfoliodiana.netlify.app"><img src="assets/header.svg" width="100%" alt="Diana Pinzon, marketing and sales automation" /></a>
 
 I design and run marketing and sales automations with n8n, GoHighLevel, Zapier and HubSpot, so every inquiry gets an answer in minutes. When no platform does what the team needs, I code it in Python, Django, Next.js or TypeScript.
 
 **[Book a free call](https://calendly.com/dianapinzon/30min)** or see the [case studies with screenshots](https://portfoliodiana.netlify.app/projects). Also on [LinkedIn](https://linkedin.com/in/dianapinzonreyes) and by [email](mailto:dianapinzon577@gmail.com). Remote from Tunja, Colombia, in Spanish and English.
 
-## What I fix
+## What I build
 
-<img src="assets/pipeline.svg" width="100%" alt="A lead arrives by message, gets an answer and ends in a booked call" />
+<img src="assets/services.svg" width="100%" alt="Instant replies, connected tools, measured campaigns and outbound prospecting" />
 
 | When this happens | I build | With |
 |---|---|---|
@@ -25,17 +25,17 @@ I design and run marketing and sales automations with n8n, GoHighLevel, Zapier a
 
 **Prospecting pipeline for CFOPro.** n8n workflows that connect ClickUp, Apollo, LinkedIn Sales Navigator and SalesHandy, without manual steps between finding a lead and writing to them.
 
-## Where I work
+## Experience
 
-**[Vulcano](https://vulcanoservices.dev)**, co-founder, automation and growth, 2026 to present. A software, data and process-automation studio I co-founded with Gabriel Castillo. I lead workflow design, lead generation, CRM operations and content strategy.
+**Co-founder, automation and growth** at [Vulcano](https://vulcanoservices.dev), 2026 to present. A software, data and process-automation studio I co-founded with Gabriel Castillo. I lead workflow design, lead generation, CRM operations and content strategy.
 
-**On My Way**, Marketing Automation Specialist, Apr. 2026 to present. WhatsApp flows that qualify and route enquiries, documented GoHighLevel automations, Webflow campaign pages, webinars and lead capture, plus the student tracker and part of the operations dashboard.
+**Marketing Automation Specialist** at On My Way, Apr. 2026 to present. WhatsApp flows that qualify and route enquiries, documented GoHighLevel automations, Webflow campaign pages, webinars and lead capture, plus the student tracker and part of the operations dashboard.
 
-**CFOPro LLC**, Virtual Assistant and Automation Support, May 2025 to Mar. 2026. n8n workflows, internal apps with React, Astro and Vite, LinkedIn outreach, cold email and newsletters.
+**Virtual Assistant and Automation Support** at CFOPro LLC, May 2025 to Mar. 2026. n8n workflows, internal apps with React, Astro and Vite, LinkedIn outreach, cold email and newsletters.
 
-**Independent**, copywriting and personal branding, 2024 to 2025. Communication strategies for technology professionals, with automated content workflows.
+**Copywriting and personal branding**, independent, 2024 to 2025. Communication strategies for technology professionals, with automated content workflows.
 
-**Clinical and Health Research Group**, Research Lead, Jun. 2024 to present. A study on the impact of social media on adolescent social skills, with statistical analysis and research automation.
+**Research Lead** at the Clinical and Health Research Group, Jun. 2024 to present. A study on the impact of social media on adolescent social skills, with statistical analysis and research automation.
 
 ## Background
 
