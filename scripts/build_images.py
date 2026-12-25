@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Render the README header and the LinkedIn banner to match the portfolio.
+"""Render the LinkedIn banner to match the portfolio.
 
-Outputs (both at double density):
-    assets/header.png            1280x400, top of README.md
-    assets/linkedin-banner.png   1584x396, LinkedIn profile background
+Output: assets/linkedin-banner.png, 1584x396 at double density. The animated header of
+README.md comes from scripts/build_svgs.py.
 
 LinkedIn layout: on desktop the profile photo covers about 568x264 px of the
 lower-left corner, and mobile shows roughly the central 60% of the width. The
@@ -40,22 +39,6 @@ body {{ position: relative; overflow: hidden; background: {LAVENDER}; color: {PL
 h1 {{ font: 400 1px/1.02 Display; letter-spacing: -0.03em; font-variation-settings: "SOFT" 100, "opsz" 96; }}
 p {{ width: max-content; padding: 17px 24px; border-radius: 28px 28px 28px 7px; background: {PAPER}; }}
 p.visitor {{ margin-left: auto; border-radius: 28px 28px 7px 28px; background: {PLUM}; color: {PAPER}; font-weight: 700; }}
-"""
-
-HEADER = f"""
-<style>
-  img {{ position: absolute; left: 56px; top: 50px; width: 300px; height: 300px; border-radius: 50%; object-view-box: inset(20% 13.75% 24% 16.25%); }}
-  .copy {{ position: absolute; left: 410px; right: 56px; top: 46px; }}
-  h1 {{ font-size: 80px; }}
-  p {{ margin-top: 26px; font-size: 24px; }}
-  p.visitor {{ margin-top: 10px; }}
-</style>
-<img src="{(ASSETS / 'portrait.webp').as_uri()}" alt="">
-<div class="copy">
-  <h1>Every lead, followed up.<br>Automatically.</h1>
-  <p>I'm Diana Pinzon. What is going on?</p>
-  <p class="visitor">My leads wait for hours</p>
-</div>
 """
 
 # The conversation of the portfolio's home page
@@ -112,7 +95,6 @@ def render(body: str, width: int, height: int, output: Path) -> None:
 
 def main() -> None:
     fetch_fonts()
-    render(HEADER, 1280, 400, ASSETS / "header.png")
     render(BANNER, 1584, 396, ASSETS / "linkedin-banner.png")
 
 

@@ -1,10 +1,12 @@
-<a href="https://portfoliodiana.netlify.app"><img src="assets/header.png" width="100%" alt="Every lead, followed up. Automatically. Diana Pinzon, marketing and sales automation" /></a>
+<a href="https://portfoliodiana.netlify.app"><img src="assets/header.svg" width="100%" alt="Every lead, followed up. Automatically. Diana Pinzon, marketing and sales automation" /></a>
 
 I design and run marketing and sales automations with n8n, GoHighLevel, Zapier and HubSpot, so every inquiry gets an answer in minutes. When no platform does what the team needs, I code it in Python, Django, Next.js or TypeScript.
 
 **[Book a free call](https://calendly.com/dianapinzon/30min)** or see the [case studies with screenshots](https://portfoliodiana.netlify.app/projects). Also on [LinkedIn](https://linkedin.com/in/dianapinzonreyes) and by [email](mailto:dianapinzon577@gmail.com). Remote from Tunja, Colombia, in Spanish and English.
 
 ## What I fix
+
+<img src="assets/pipeline.svg" width="100%" alt="A lead arrives by message, gets an answer and ends in a booked call" />
 
 | When this happens | I build | With |
 |---|---|---|
